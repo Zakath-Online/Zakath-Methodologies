@@ -8,7 +8,7 @@
 | School(s) of thought represented | |
 | Authors | |
 | Review record | Not yet reviewed |
-| Machine-readable config | [config.json](config.json) |
+| Machine-readable config | `config.json` in this folder |
 
 > This specification documents a methodology. It is not a fatwa. Consult a qualified scholar about your personal circumstances.
 

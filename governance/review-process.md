@@ -23,7 +23,7 @@ Copy [templates/methodology-specification.md](../templates/methodology-specifica
 
 - answer every question in the [question catalogue](../questions/README.md), or mark it `unresolved`;
 - include worked examples with expected results;
-- include a machine-readable config based on [templates/methodology-config.example.json](../templates/methodology-config.example.json).
+- include a machine-readable config based on [templates/methodology-config.example.json](../templates/methodology-config.example.json) that passes the [config schema](../schema/README.md) check in CI.
 
 The draft's status is `proposed`.
 

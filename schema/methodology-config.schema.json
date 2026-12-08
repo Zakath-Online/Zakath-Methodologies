@@ -1,0 +1,334 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://methodology.zakath.online/schema/methodology-config.schema.json",
+  "title": "Zakath Online methodology configuration",
+  "description": "Machine-readable form of a methodology specification, as applied by Zakath-Engine (MethodologyConfig). Structure only: values come from a reviewed specification.",
+  "type": "object",
+  "required": [
+    "id",
+    "version",
+    "title",
+    "status",
+    "specificationRef",
+    "rate",
+    "assetTreatment",
+    "liabilityTreatment",
+    "nisab",
+    "hawl"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "$comment": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^ZO-M-([0-9]{4}|XXXX)$"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "enum": [
+        "proposed",
+        "under_review",
+        "approved",
+        "deprecated"
+      ]
+    },
+    "specificationRef": {
+      "type": "string",
+      "minLength": 1
+    },
+    "rate": {
+      "type": "string",
+      "description": "Decimal in (0, 1]. Empty only in the unfilled template.",
+      "pattern": "^$|^(0\\.[0-9]*[1-9][0-9]*|1(\\.0+)?)$"
+    },
+    "assetTreatment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "cash_and_savings",
+        "gold",
+        "silver",
+        "shares_and_investments",
+        "cryptocurrency",
+        "business_assets",
+        "receivables"
+      ],
+      "properties": {
+        "cash_and_savings": {
+          "$ref": "#/$defs/assetTreatment"
+        },
+        "gold": {
+          "$ref": "#/$defs/assetTreatment"
+        },
+        "silver": {
+          "$ref": "#/$defs/assetTreatment"
+        },
+        "shares_and_investments": {
+          "$ref": "#/$defs/assetTreatment"
+        },
+        "cryptocurrency": {
+          "$ref": "#/$defs/assetTreatment"
+        },
+        "business_assets": {
+          "$ref": "#/$defs/assetTreatment"
+        },
+        "receivables": {
+          "$ref": "#/$defs/assetTreatment"
+        }
+      }
+    },
+    "liabilityTreatment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "debt_due_now",
+        "debt_instalment_upcoming",
+        "business_payables",
+        "unpaid_bills",
+        "other"
+      ],
+      "properties": {
+        "debt_due_now": {
+          "$ref": "#/$defs/liabilityTreatment"
+        },
+        "debt_instalment_upcoming": {
+          "$ref": "#/$defs/liabilityTreatment"
+        },
+        "business_payables": {
+          "$ref": "#/$defs/liabilityTreatment"
+        },
+        "unpaid_bills": {
+          "$ref": "#/$defs/liabilityTreatment"
+        },
+        "other": {
+          "$ref": "#/$defs/liabilityTreatment"
+        }
+      }
+    },
+    "nisab": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "basis",
+            "comparison"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "enum": [
+                "gold",
+                "silver",
+                "lower_of_gold_and_silver"
+              ]
+            },
+            "goldGrams": {
+              "type": "string",
+              "pattern": "^(0|[1-9][0-9]*)(\\.[0-9]+)?$"
+            },
+            "silverGrams": {
+              "type": "string",
+              "pattern": "^(0|[1-9][0-9]*)(\\.[0-9]+)?$"
+            },
+            "comparison": {
+              "enum": [
+                "gte",
+                "gt"
+              ]
+            },
+            "specRef": {
+              "type": "string",
+              "description": "Link or anchor in the specification supporting this value."
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "basis",
+            "note"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "const": "unresolved"
+            },
+            "note": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      ]
+    },
+    "hawl": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "mode"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "mode": {
+              "const": "user_attestation"
+            },
+            "specRef": {
+              "type": "string",
+              "description": "Link or anchor in the specification supporting this value."
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "mode",
+            "note"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "mode": {
+              "const": "unresolved"
+            },
+            "note": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      ]
+    }
+  },
+  "$defs": {
+    "assetTreatment": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "treatment",
+            "proportion"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "treatment": {
+              "const": "include"
+            },
+            "proportion": {
+              "type": "string",
+              "pattern": "^(0(\\.[0-9]+)?|1(\\.0+)?)$",
+              "description": "A decimal fraction in [0, 1]."
+            },
+            "specRef": {
+              "type": "string",
+              "description": "Link or anchor in the specification supporting this value."
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "treatment"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "treatment": {
+              "const": "exclude"
+            },
+            "specRef": {
+              "type": "string",
+              "description": "Link or anchor in the specification supporting this value."
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "treatment",
+            "note"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "treatment": {
+              "const": "unresolved"
+            },
+            "note": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      ]
+    },
+    "liabilityTreatment": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "treatment",
+            "proportion"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "treatment": {
+              "const": "deduct"
+            },
+            "proportion": {
+              "type": "string",
+              "pattern": "^(0(\\.[0-9]+)?|1(\\.0+)?)$",
+              "description": "A decimal fraction in [0, 1]."
+            },
+            "specRef": {
+              "type": "string",
+              "description": "Link or anchor in the specification supporting this value."
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "treatment"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "treatment": {
+              "const": "not_deductible"
+            },
+            "specRef": {
+              "type": "string",
+              "description": "Link or anchor in the specification supporting this value."
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "treatment",
+            "note"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "treatment": {
+              "const": "unresolved"
+            },
+            "note": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      ]
+    }
+  }
+}

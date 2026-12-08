@@ -7,4 +7,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ### Added
 
+- JSON Schema for methodology configs, a validation script, and a CI job that checks every config.
+
+## Initial
+
+### Added
+
 - Initial repository scaffolding, tooling, CI and documentation.

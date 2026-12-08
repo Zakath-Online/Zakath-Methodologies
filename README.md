@@ -56,6 +56,7 @@ Read the full [review process](governance/review-process.md).
 | --- | --- |
 | [governance/](governance/) | Principles, review process, reviewer criteria and source standards |
 | [templates/](templates/) | Specification, review record and machine-readable config templates |
+| [schema/](schema/) | JSON Schema for methodology configs, checked in CI |
 | [methodologies/](methodologies/) | Published methodologies and their review records (none yet) |
 | [questions/](questions/) | The catalogue of questions every methodology must answer |
 

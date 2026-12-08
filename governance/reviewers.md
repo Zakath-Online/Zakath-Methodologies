@@ -19,4 +19,4 @@ Reviewers confirm that a specification accurately and coherently represents the 
 
 ## Becoming a reviewer
 
-Contact the organisation owners through the channels listed in [SUPPORT.md](https://github.com/Zakath-Online/.github/blob/main/SUPPORT.md). Maintainers will discuss how you would like to be involved and how you would like to be credited.
+Email [hello@zakath.online](mailto:hello@zakath.online), or comment on the [call for reviewers](https://github.com/Zakath-Online/Zakath-Methodologies/issues/3). Maintainers will discuss how you would like to be involved and how you would like to be credited.

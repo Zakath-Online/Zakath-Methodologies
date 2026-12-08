@@ -17,6 +17,10 @@ A methodology reviewer should:
 
 Reviewers confirm that a specification accurately and coherently represents the methodology it describes, and that its sources support it. Reviewers do not review software code. Approval of a specification is not an endorsement of Zakath Online as a whole unless the reviewer explicitly states otherwise in writing.
 
+## Questions
+
+See the [reviewer FAQ](reviewer-faq.md).
+
 ## Becoming a reviewer
 
 Email [hello@zakath.online](mailto:hello@zakath.online), or comment on the [call for reviewers](https://github.com/Zakath-Online/Zakath-Methodologies/issues/3). Maintainers will discuss how you would like to be involved and how you would like to be credited.

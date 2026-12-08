@@ -18,7 +18,8 @@
   <a href="governance/review-process.md">Review process</a> ·
   <a href="governance/principles.md">Principles</a> ·
   <a href="governance/source-standards.md">Source standards</a> ·
-  <a href="questions/README.md">Open questions</a>
+  <a href="questions/README.md">Open questions</a> ·
+  <a href="governance/reviewer-faq.md">Reviewer FAQ</a>
 </p>
 
 </div>

@@ -49,6 +49,12 @@ This catalogue lists **questions only**. It deliberately takes no position on an
 | Q-L-04 | Unpaid bills | Are they deductible? | `liabilityTreatment.unpaid_bills` |
 | Q-L-05 | Other liabilities | How should other liabilities be treated? | `liabilityTreatment.other` |
 
+## Valuation is not treatment
+
+Zakath-Engine can value some entries mechanically before any methodology applies: a weight of gold or silver at a supplied price per gram, and a quantity of a security at a supplied unit price. These are arithmetic on the user's inputs and timestamped prices.
+
+They do not answer any question above. For example, valuing ten fund units at their market price does not decide Q-A-04, which asks whether that market value, or only the underlying zakatable assets, is zakatable. Until a methodology resolves a category, the engine blocks any calculation that includes it.
+
 ## Proposing a new question
 
 Open an issue with the methodology proposal form and choose **Other**. New questions may require new engine fields. These are added to Zakath-Engine only after the question is accepted here.

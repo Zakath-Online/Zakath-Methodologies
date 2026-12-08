@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ### Added
 
+- Note in the question catalogue that mechanical valuation (by weight or quantity) does not resolve any treatment question.
 - JSON Schema for methodology configs, a validation script, and a CI job that checks every config.
 - Reviewer FAQ and a pull request template for methodology changes.
 

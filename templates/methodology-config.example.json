@@ -1,0 +1,69 @@
+{
+  "$comment": "Template only. Every value is unresolved and 'rate' is intentionally empty. Fill each field from the approved specification; see questions/README.md for the question IDs.",
+  "id": "ZO-M-XXXX",
+  "version": "0.1.0",
+  "title": "<Methodology title>",
+  "status": "proposed",
+  "specificationRef": "https://github.com/Zakath-Online/Zakath-Methodologies/blob/main/methodologies/ZO-M-XXXX/specification.md",
+  "rate": "",
+  "assetTreatment": {
+    "cash_and_savings": {
+      "treatment": "unresolved",
+      "note": "Awaiting a reviewed answer to Q-A-01."
+    },
+    "gold": {
+      "treatment": "unresolved",
+      "note": "Awaiting a reviewed answer to Q-A-02."
+    },
+    "silver": {
+      "treatment": "unresolved",
+      "note": "Awaiting a reviewed answer to Q-A-03."
+    },
+    "shares_and_investments": {
+      "treatment": "unresolved",
+      "note": "Awaiting a reviewed answer to Q-A-04."
+    },
+    "cryptocurrency": {
+      "treatment": "unresolved",
+      "note": "Awaiting a reviewed answer to Q-A-05."
+    },
+    "business_assets": {
+      "treatment": "unresolved",
+      "note": "Awaiting a reviewed answer to Q-A-06."
+    },
+    "receivables": {
+      "treatment": "unresolved",
+      "note": "Awaiting a reviewed answer to Q-A-07."
+    }
+  },
+  "liabilityTreatment": {
+    "debt_due_now": {
+      "treatment": "unresolved",
+      "note": "Awaiting a reviewed answer to Q-L-01."
+    },
+    "debt_instalment_upcoming": {
+      "treatment": "unresolved",
+      "note": "Awaiting a reviewed answer to Q-L-02."
+    },
+    "business_payables": {
+      "treatment": "unresolved",
+      "note": "Awaiting a reviewed answer to Q-L-03."
+    },
+    "unpaid_bills": {
+      "treatment": "unresolved",
+      "note": "Awaiting a reviewed answer to Q-L-04."
+    },
+    "other": {
+      "treatment": "unresolved",
+      "note": "Awaiting a reviewed answer to Q-L-05."
+    }
+  },
+  "nisab": {
+    "basis": "unresolved",
+    "note": "Awaiting reviewed answers to Q-N-01 to Q-N-04."
+  },
+  "hawl": {
+    "mode": "unresolved",
+    "note": "Awaiting a reviewed answer to Q-H-01."
+  }
+}

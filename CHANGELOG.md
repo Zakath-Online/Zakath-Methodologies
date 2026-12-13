@@ -5,6 +5,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-13
+
+Process and tooling release. No methodology has been approved, and nothing here is a ruling.
+
 ### Added
 
 - Note in the question catalogue that mechanical valuation (by weight or quantity) does not resolve any treatment question.
